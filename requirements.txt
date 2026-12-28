@@ -1,3 +1,12 @@
-tensorflow==2.3.1
-uvicorn==0.12.2
-fastapi==0.63.0
+## Pustaka yang akan saya gunakan:
+- **TensorFlow** (`tensorflow==2.3.1`) – Untuk memproses model AI / *machine learning*.
+- **Uvicorn** (`uvicorn==0.12.2`) – Sebagai *server* ASGI untuk menjalankan aplikasi.
+- **FastAPI** (`fastapi==0.63.0`) – *Framework* untuk membuat API bot.
+
+## Referensi yang berguna:
+- Dokumentasi resmi Python / FastAPI / TensorFlow
+- Referensi 2
+
+## Artikel panduan yang akan membantu saya selama pengembangan
+Panduan dasar membuat API dengan FastAPI dan menghubungkannya ke model TensorFlow:
+[Tutorial FastAPI & TensorFlow](https://tiangolo.com)
