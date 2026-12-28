@@ -8,15 +8,15 @@ Ide: Bot ini adalah pembuatan server untuk mencari kalau ada yang membuang sampa
 4. Dashboard Pemantauan: Menyediakan tampilan ringkasan untuk melihat area mana yang paling sering terjadi pelanggaran kebersihan.
 
 Tools:
-Bahasa Pemrograman: Python
-Computer Vision & AI: OpenCV, YOLOv8 (deteksi objek & tindakan membuang sampah)
-Integrasi Bot: Discord.py / Python-Telegram-Bot
-Database: SQLite / PostgreSQL (menyimpan log waktu, lokasi kamera, dan bukti gambar)
-Dashboard: Streamlit atau Flask
+1. Bahasa Pemrograman: Python
+2. Computer Vision & AI: OpenCV, YOLOv8 (deteksi objek & tindakan membuang sampah)
+3. Integrasi Bot: Discord.py / Python-Telegram-Bot
+4. Database: SQLite / PostgreSQL (menyimpan log waktu, lokasi kamera, dan bukti gambar)
+5. Dashboard: Streamlit atau Flask
 
 Commands:
-`/start` — Memulai bot dan menampilkan panduan penggunaan.
-`/status` — Mengecek status koneksi kamera/CCTV yang sedang aktif memantau.
-`/laporan` — Menampilkan ringkasan pelanggaran terbaru beserta bukti tangkapan layar.
-`/lokasi` — Melihat daftar titik lokasi kamera dan area dengan pelanggaran terbanyak.
-`/alert [on/off]` — Mengaktifkan atau menonaktifkan notifikasi peringatan instan ke server.
+1. `/start` — Memulai bot dan menampilkan panduan penggunaan.
+2. `/status` — Mengecek status koneksi kamera/CCTV yang sedang aktif memantau.
+3. `/laporan` — Menampilkan ringkasan pelanggaran terbaru beserta bukti tangkapan layar.
+4. `/lokasi` — Melihat daftar titik lokasi kamera dan area dengan pelanggaran terbanyak.
+5. `/alert [on/off]` — Mengaktifkan atau menonaktifkan notifikasi peringatan instan ke server.
