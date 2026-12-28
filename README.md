@@ -1,1 +1,3 @@
 # botlulus
+
+Ide: 
